@@ -1,4 +1,4 @@
-# Research & Publications — Preet Gandhi
+# Research & Publications - Preet Gandhi
 
 [Visit the website](https://preet-gandhi.github.io/research-and-publications/)
 
